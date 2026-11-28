@@ -9,6 +9,14 @@ Je kunt ook rechtstreeks naar
 
 ![Het Scratch-scherm met de knop Word lid](https://github.com/user-attachments/assets/7a59d0dc-1597-4c1f-9222-8446112e1b70)
 
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/7a59d0dc-1597-4c1f-9222-8446112e1b70"
+    alt="Scratch-startpagina met de knop “Word lid”"
+    width="600"
+  >
+</p>
+
 ## Stap 2: Kies een gebruikersnaam
 Kies een gebruikersnaam die geen persoonlijke informatie bevat. 
 
