@@ -1,5 +1,5 @@
 # Maak een Scratch-account
-Met een Scratch-account kun je thuis of op school verderwerken aan je projecten.
+Met een Scratch-account kun je thuis, op school of een volgende keer in de bibliotheek verder kunt werken aan je projecten.
 
 ## Stap 1: Open de Scratch-website
 Ga naar [scratch.mit.edu](https://scratch.mit.edu/) en klik op **Word lid**.
