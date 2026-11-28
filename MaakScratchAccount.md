@@ -1,11 +1,7 @@
 # Maak een Scratch-account
-
-## Doel
-
 Met een Scratch-account kun je thuis of op school verderwerken aan je projecten.
 
 ## Stap 1: Open de Scratch-website
-
 Ga naar [scratch.mit.edu](https://scratch.mit.edu/) en klik op **Word lid**.
 
 Je kunt ook rechtstreeks naar
@@ -14,15 +10,12 @@ Je kunt ook rechtstreeks naar
 ![Het Scratch-scherm met de knop Word lid](https://github.com/user-attachments/assets/7a59d0dc-1597-4c1f-9222-8446112e1b70)
 
 ## Stap 2: Kies een gebruikersnaam
-
 Kies een gebruikersnaam die geen persoonlijke informatie bevat. 
 
 ## Stap 3: Kies een wachtwoord
-
 Kies een sterk wachtwoord. Zorg ervoor dat niemand anders het wachtwoord kent.
 
 ## Stap 4: Vul je gegevens in
-
 Vul daarna het volgende in:
 
 - je land;
@@ -31,7 +24,6 @@ Vul daarna het volgende in:
 - je geslacht.
 
 ## Stap 5: Vul een e-mailadres in
-
 Vul een e-mailadres in waarmee je het Scratch-account later kunt openen.
 
 Heb je geen eigen e-mailadres? Vraag dan een ouder, verzorger of leerkracht om hulp.
